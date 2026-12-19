@@ -20,7 +20,7 @@
     <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageTags>dota, dota2, api, opendota, opendota.com, client</PackageTags>
-    <PackageIcon>icon-144x144.png</PackageIcon>
+    <PackageIcon>icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageReleaseNotes>See $(ProjectRepositoryUrl)/blob/master/CHANGELOG.md for release notes and breaking changes.</PackageReleaseNotes>
     <Company>d1rknwh1te3</Company>
@@ -28,7 +28,7 @@
   </PropertyGroup>
   
   <ItemGroup Condition="'$(MSBuildProjectName)' == 'OpenDota.NET' Or '$(MSBuildProjectName)' == 'OpenDota.NET.Microsoft.DependencyInjection'">
-    <None Include="$(MSBuildThisFileDirectory)icon-144x144.png" Pack="true" PackagePath="\" />
+    <None Include="$(MSBuildThisFileDirectory).github/assets/OpenDota.NET.png" Pack="true" PackagePath="icon.png" />
     <None Include="$(MSBuildThisFileDirectory)LICENSE" Pack="true" PackagePath="\" />
     <None Include="$(MSBuildProjectDirectory)\README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
